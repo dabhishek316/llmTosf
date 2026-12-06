@@ -1,0 +1,7 @@
+*.backup.ipynb
+simple_prompt.before_*.ipynb
+refund_factory/
+video_script*.md
+.ipynb_checkpoints/
+__pycache__/
+.env

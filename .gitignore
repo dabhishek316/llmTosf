@@ -5,3 +5,4 @@ video_script*.md
 .ipynb_checkpoints/
 __pycache__/
 .env
+make_stage_diagrams.py

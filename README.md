@@ -25,4 +25,3 @@ The setup cell asks for your Anthropic key and keeps it only in the running sess
 
 - `simple_prompt.ipynb` - the notebook, with a diagram for every stage
 - `stage1_prompt.png` ... `stage6_factory.png` - the stage diagrams
-- `make_stage_diagrams.py` - the script that draws the diagrams
